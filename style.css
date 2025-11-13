@@ -1,0 +1,265 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  width: 100%;
+  height: 100%;
+  overflow-x: hidden;
+}
+/* ******************************** HEADER SECTION ***************************************** */
+header {
+  width: 100%;
+  height: 4rem;
+  background-color: rgb(194, 185, 185);
+  padding: 0 1rem;
+}
+header nav {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  max-width: 70rem;
+  margin: 0 auto;
+  /* background-color: aqua; */
+}
+
+header nav .links {
+  /* background-color: teal; */
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+header nav .links .logo {
+  color: rgb(34, 149, 149);
+  font-weight: bolder;
+}
+header nav .links a {
+  text-decoration: none;
+  color: rgb(56, 55, 55);
+}
+header nav .btns {
+  /* background-color: red; */
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+header nav .btns a {
+  text-decoration: none;
+  color: rgb(56, 55, 55);
+  font-size: 1.2rem;
+}
+header nav .btns button {
+  background-color: rgb(34, 149, 149);
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+}
+
+/* media query for header  */
+@media (max-width: 768px) {
+  header nav .links a {
+    display: none;
+  }
+}
+
+/* ************************************* VISIBILITY SECTION ******************************* */
+.visibility {
+  max-width: 30rem;
+  /* background-color: red; */
+  margin: 5rem auto;
+  text-align: center;
+  font-family: cursive;
+  padding: 0 2rem;
+}
+.visibility span {
+  color: rgb(34, 149, 149);
+}
+.visibility h2 {
+  margin-bottom: 1rem;
+}
+.visibility p {
+  color: rgba(0, 0, 0, 0.532);
+}
+
+/* ************************* TRUCKLOAD SECTION ************************** */
+.truckload {
+  width: 100%;
+  height: 50rem;
+  /* background-color: tomato; */
+}
+.truckload .wrapper {
+  max-width: 70rem;
+  height: fit-content;
+  background-color: #f0f0f0;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  border-radius: 10px;
+}
+.truckload .chotu-nav {
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  background-color: #dcdcdc;
+  border-radius: 40px;
+  padding: 15px 0px;
+  position: relative;
+  top: 15px;
+}
+.truckload .chotu-nav .slider {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 33.33%;
+  border-radius: 50px;
+  background-color: orange;
+}
+.truckload .chotu-nav img {
+  width: 40px;
+}
+
+
+
+.truckload .chotu-nav .menu {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  z-index: 1;
+}
+
+.truckload .chotu-container {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding: 1.5rem;
+}
+.truckload .chotu-container h2 {
+  font-size: 18px;
+  font-weight: normal;
+}
+.truckload .chotu-container > p {
+  font-size: 40px;
+  font-weight: normal;
+  font-family: cursive;
+}
+
+
+
+.truckload .chotu-container .grid img {
+  width: 40px;
+  border-radius: 100%;
+  /* background-color: aqua; */
+  background-color: black;
+}
+
+.truckload .chotu-container .grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  padding: 2rem;
+  gap: 3rem;
+  background-color: #dcdcdc;
+  border-radius: 10px;
+  /* place-items: center; */
+}
+
+@media (max-width: 580px) {
+  .truckload .chotu-nav {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+    align-items: center;
+    gap: 2rem;
+  }
+  /* .truckload .chotu-container .slider {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 33.33%;
+    border-radius: 50px;
+    background-color: transparent;
+  } */
+   .truckload .chotu-container .grid{
+    grid-template-columns: repeat(1, 1fr);
+   }
+}
+.truckload .chotu-container .grid .grid-items {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+.truckload .chotu-container .grid2 {
+  background-color: transparent;
+}
+.truckload .chotu-container .grid2 img {
+  background-color: rgb(34, 149, 149);
+}
+.truckload .chotu-container button {
+  background-color: transparent;
+  border-color: rgba(0, 0, 0, 0.473);
+  width: fit-content;
+  padding: 14px 22px;
+  border-radius: 10px;
+  margin-left: 1rem;
+}
+
+/* ****************** PLANNING SECTION ************************** */
+.truckload .marketplace {
+  padding-top: 20px;
+  max-width: 70rem;
+  margin: 0 auto;
+  width: 100%;
+  height: 30rem;
+  padding-bottom: 2rem;
+  position: relative;
+}
+.truckload .marketplace img {
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+  /* width: 40px; */
+}
+.truckload .overlay {
+  width: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  color: white;
+}
+.truckload .overlay .wrapper {
+  max-width: 30rem;
+  margin: auto;
+  background-color: transparent;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.4rem;
+}
+.truckload .overlay .wrapper img {
+  width: 60px;
+  background-color: #0197fe;
+  padding: 10px;
+  border-radius: 20px;
+}
+.truckload .overlay .wrapper button {
+  background-color: rgb(34, 149, 149);
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+  width: fit-content;
+  text-align: center;
+}
